@@ -2,7 +2,7 @@
 layout: post
 title: "IBPS Clerk Prelims Result 2026 – Check CRP CSA-XVI Qualifying Status & Mains Date"
 date: 2026-10-26
-categories: [Results, Banking]
+categories: results
 tags: [IBPS Clerk Result 2026, IBPS CSA XVI, Sarkari Result, Bank Jobs]
 description: "Check IBPS Clerk Prelims Result 2026 status, direct links, important dates, shift timings, and Mains exam schedule for 11,663 Customer Service Associate vacancies."
 image: "https://www.jobtejas.com/wp-content/uploads/IBPS-Clerk-Prelims-Result-2026-1024x576.webp"
