@@ -5,7 +5,7 @@ date: 2026-11-26
 categories: results
 tags: [Punjab Police Constable Result 2026, Punjab Police Cut Off 2026, Punjab Police Merit List 2026, Punjab Police PST PMT Result 2026, Punjab Police Stage III Document Scrutiny, punjabpolice.gov.in Result PDF]
 description: "Punjab Police Constable Result 2026 has been declared for Stage-II (PST/PMT) at punjabpolice.gov.in. Download the merit list PDF for 8,342 shortlisted candidates against 3,298 Constable vacancies."
-image: "https://www.jobtejas.com/wp-content/uploads/Punjab-Police-Constable-Result-2026-1024x576.webp"
+image: "https://www.jobtejas.com/wp-content/uploads/PUNJAB-POLICE-CONSTABLE-RESULT-2026-936x1024.webp"
 ---
 
 ## Punjab Police Constable Result 2026 – Overview
